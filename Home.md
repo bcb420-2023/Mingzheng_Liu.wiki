@@ -6,6 +6,8 @@ My email address is [mingzheng.liu@mail.utoronto.ca].
 
 __TOC__
 
+= insights!: =
+* [insights!](https://github.com/bcb420-2023/Mingzheng_Liu/wiki/insights!)
 
 = Jornal Pages: =
 * 
