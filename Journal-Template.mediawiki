@@ -1,13 +1,15 @@
 
  # Title 
+
 __TOC__
+= Preparation =
 == Objective ==
 *
 == Duration ==
 * Time estimated h; taken h;
 * Date started: 
 * Date completed:
-== Content ==
+= Content =
 # 
 ## 
 ### 
