@@ -2,7 +2,7 @@
  # Title 
 
 __TOC__
-= Preparation =
+= Prepare =
 == Objective ==
 *
 == Duration ==
