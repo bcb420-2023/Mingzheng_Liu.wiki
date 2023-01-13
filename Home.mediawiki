@@ -14,5 +14,3 @@ __TOC__
 
 = Assignments =
 
-
-{{CC-BY}}
