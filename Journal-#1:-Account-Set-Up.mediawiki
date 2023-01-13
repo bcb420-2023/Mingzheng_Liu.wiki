@@ -23,5 +23,3 @@ __TOC__
 == Conclusion ==
 * I am still confused about what docker is and how it work, so I will try to understand the tutorial they give to me.
 * Next step: try to figure out what docker does.
-
-...{{CC-BY}}
