@@ -17,7 +17,7 @@ __TOC__
 # Add links to my wiki and repo to the main Student Wiki page Links.
 # Download and install docker Links.
 # Create a new image and container from the bcb420 Dockerfile ## [https://hub.docker.com/repository/docker/risserlin/bcb420-base-image bcb420_docker_link]
-# Document your progress as a new entry in your journal
+# Document your progress as [https://github.com/bcb420-2023/Mingzheng_Liu/wiki/Journal-%231:-Account-Set-Up a new entry] in your journal
 
 == Conclusion ==
 * I am still confused about what docker is and how it work, so I will try to understand the tutorial they give to me.
