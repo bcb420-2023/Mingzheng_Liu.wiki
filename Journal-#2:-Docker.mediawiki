@@ -2,7 +2,7 @@ __TOC__
 = Prepare =
 == Objective ==
 * To understand what Docker is and how to use it.
-* Finish Homework assignment of Docker for BCB420
+* Finish homework assignment of Docker for BCB420
 == Duration ==
 * Time estimated 1 h; taken 3 h;
 * Date started: Jan 13th
