@@ -1,24 +1,32 @@
 __TOC__
 = Prepare =
 == Objective ==
-* To set up the account used for BCB420
-* "set up my repository, personal page info, and get started on my journal entries."
+* To understand what Docker is and how to use it.
+* Finish Homework assignment of Docker for BCB420
 == Duration ==
 * Time estimated 1 h; taken 1 h;
-* Date started: Jan 9th
-* Date completed: Jan 12th
+* Date started: Jan 13th
+* Date completed: Jan 19th
 = Content =
-# submit issue in the Student Wiki repo
- Name: mingzheng Liu
- GitHub username: MingLIUUU
+# What is Docker?
 
-# Set up [https://github.com/bcb420-2023/Mingzheng_Liu/wiki Student Wiki Page].
-# Start the course journal on my repo wiki.
-# Add links to my wiki and repo to the main Student Wiki page Links.
-# Download and install docker Links.
-# Create a new image and container from the bcb420 Dockerfile
-## [https://hub.docker.com/repository/docker/risserlin/bcb420-base-image bcb420_docker_link]
-# Document your progress as [https://github.com/bcb420-2023/Mingzheng_Liu/wiki/Journal-%231:-Account-Set-Up a new entry] in your journal
+##A tutorial by Docker
+
+### First, clone a repository. 
+Clone the repo by running Git in a container.
+ docker run --name repo alpine/git clone \ https://github.com/docker/getting-started.git
+ docker cp repo:/git/getting-started/ .
+
+### Second, Build the image (what is image?)
+A docker image is a private file system for yhe container, providing all the files and code my conrtainer needs.
+ cd getting-started
+ docker build -t docker101tutorial .
+
+### Third, run the container.
+Starte a container based on the image you build in the previous step. Running a container lauches my application with private resources, securelyt isolated from the rest of my machine.
+ docker run -d -p 80:80 \ --name docker-tutorial
+ docker101tutorial 
+
 
 == Conclusion ==
 * I am still confused about what docker is and how it work, so I will try to understand the tutorial they give to me.
