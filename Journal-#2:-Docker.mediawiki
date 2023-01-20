@@ -35,12 +35,11 @@ A tutorial by Docker
  RUN R -e "BiocManager::install(c('DESeq2', 'pheatmap'))"
  RUN R -e "install.packages('pandoc')"
 
-* Create a container with my Docker image
-Use command <code>docker build . -t bcb420_docker_homework</code> on the powershell to start building.
-Use following command in the shellprompt to build my own image:
+* Create a container with my Docker image. <br /> Use following command in the shellprompt to build my own image:
 <code>docker build . -t bcb420_docker_homework</code> on the powershell to start building.
 <code>docker run -e PASSWORD=changeit --rm -v %cd%:/home/rstudio/projects -p 8787:8787 bcb420_docker_homework</code>
 
+I change from ${PWD}: to %cd%: since there is no pwd command in windows system, [https://michaelbrooks.co.uk/windows-version-of-linuxs-pwd/ solution reference].
 * Use your image to create a basic RNotebook that does the following 4 tasks
 
  # create the 5 by 10 matrix of random integers
