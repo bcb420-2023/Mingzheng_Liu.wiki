@@ -64,6 +64,7 @@ A tutorial by Docker
  # Add Fold Change column to matrix m
  cbind(m, FC)
 
-
+* Push your Docker file and your basic RNotebook to your [https://github.com/bcb420-2023/Mingzheng_Liu github repo]
+* Log your progress in your [https://github.com/bcb420-2023/Mingzheng_Liu/wiki/Journal-%232:-Docker journal]
 == Conclusion ==
 * Next step: Go review R prepare materials and get prepared for the quiz next week!
