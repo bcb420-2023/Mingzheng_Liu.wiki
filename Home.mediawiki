@@ -4,7 +4,7 @@ I am a Bioinformatics Specialist and Physiology Major student in my 4th year.
 
 I love movies, dogs and anything that is funny and silly.
 
-I am working on a project about tracking animals in marklerless-environment videos involving deep-network training (a software named DeelpLabCut). I think its is so cool that this thing can save a lot of manpower in the laboratory!! Check [http://www.mackenziemathislab.org/deeplabcut/ Mathis Lab].
+I am working on a project about tracking animals in marklerless-environment videos involving deep-network training (a software named DeelpLabCut). I think its is so cool that this thing can save a lot of manpower in the laboratory!! Check [http://www.mackenziemathislab.org/deeplabcut/ DeepLabCut in Mathis Lab].
 
 My email address is [mingzheng.liu@mail.utoronto.ca].
 
@@ -15,6 +15,7 @@ __TOC__
 
 = Journal Pages =
 * [https://github.com/bcb420-2023/Mingzheng_Liu/wiki/Journal-%231:-Account-Set-Up #1 Account Set Up]
+* [https://github.com/bcb420-2023/Mingzheng_Liu/wiki/Journal-%232:-Docker #2 Docker]
 
 = Assignments =
 
