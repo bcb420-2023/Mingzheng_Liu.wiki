@@ -4,29 +4,34 @@ __TOC__
 * To understand what Docker is and how to use it.
 * Finish Homework assignment of Docker for BCB420
 == Duration ==
-* Time estimated 1 h; taken 1 h;
+* Time estimated 1 h; taken 3 h;
 * Date started: Jan 13th
 * Date completed: Jan 19th
 = Content =
-# What is Docker?
+== What is Docker? How to use it? == 
+A tutorial by Docker
 
-##A tutorial by Docker
-
-### First, clone a repository. 
-Clone the repo by running Git in a container.
+* First, clone a repository. <br />Clone the repo by running Git in a container.
  docker run --name repo alpine/git clone \ https://github.com/docker/getting-started.git
  docker cp repo:/git/getting-started/ .
 
-### Second, Build the image (what is image?)
-A docker image is a private file system for yhe container, providing all the files and code my conrtainer needs.
- cd getting-started
+* Second, Build the image (what is image?) <br />A docker image is a private file system for yhe container, providing all the files and code my conrtainer needs.
+ cd getting-started 
  docker build -t docker101tutorial .
 
-### Third, run the container.
-Starte a container based on the image you build in the previous step. Running a container lauches my application with private resources, securelyt isolated from the rest of my machine.
- docker run -d -p 80:80 \ --name docker-tutorial
- docker101tutorial 
+* Third, run the container. <br />Starte a container based on the image you build in the previous step. Running a container lauches my application with private resources, securelyt isolated from the rest of my machine.
+** <code>-d</code> - run the container indetached mode
+** <code> -p 80:80 </code> - map port 80 of the host to port 80 in the container
+** <code> docker/getting-started</code> - the image to use
+ docker run -d -p 80:80 \ --name docker-tutorial docker101tutorial 
 
+== Docker Homework Assisgnment for BCB420 ==
+# Create your own Docker image built from the course base docker image. <br /> * write a dockerfile to build my docker image:
+ FROM risserlin/bcb420-base-image:winter2023
+ RUN R -e "BiocManager::install(c('DESeq2', 'pheatmap'))"
+ RUN R -e "install.packages('pandoc')"
+Use command <code>docker build . -t bcb420_docker_homework</code> on the powershell to start building.
+<code>docker run -e PASSWORD=changeit --rm -v %cd%:/home/rstudio/projects -p 8787:8787 bcb420_docker_homework</code>
 
 == Conclusion ==
 * I am still confused about what docker is and how it work, so I will try to understand the tutorial they give to me.
