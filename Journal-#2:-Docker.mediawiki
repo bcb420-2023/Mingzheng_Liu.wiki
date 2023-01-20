@@ -39,7 +39,7 @@ A tutorial by Docker
 <code>docker build . -t bcb420_docker_homework</code> on the powershell to start building.
 <code>docker run -e PASSWORD=changeit --rm -v %cd%:/home/rstudio/projects -p 8787:8787 bcb420_docker_homework</code>
 
-I change from <code> ${PWD}: <\code> to <code> %cd%: <\code> since I get an error with <code> ${PWD}: <\code> in windows system, [https://michaelbrooks.co.uk/windows-version-of-linuxs-pwd/ solution reference].
+I change from ${PWD}: to %cd%: since I get an error with ${PWD}: in windows system, [https://michaelbrooks.co.uk/windows-version-of-linuxs-pwd/ solution reference].
 * Use your image to create a basic RNotebook that does the following 4 tasks
 
  # create the 5 by 10 matrix of random integers
