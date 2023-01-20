@@ -2,3 +2,6 @@ __TOC__
 
 = Jan 11th, 2023 =
 First day to start documenting the course journal. This course is pretty similar to MGY441 I have taken. I hope I can keep up with everything.
+
+= Jan 19th, 2023 =
+Today is the Thursday of the second week of this semester. I am thinking to document my progress with this course. I did not do well in the mock quiz in class on Tuesday. I am thinking to go through the R material during the weekend or at least before the quiz nextweek. I am having some experience with the Docker. I found that a software that is ouside this course but I have been using for my project since last semester offers an alternative way of installation that involves Docker. I thinking using it possibly will improve my experience with the Docker. I am going to have a try.
