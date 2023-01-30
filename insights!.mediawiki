@@ -11,7 +11,7 @@ Today is the day before our class in week 4. I am trying to write something to d
 
 Last week I took the R basic quiz and I had a feeling that some manipulation of the matrix or data.frame object is similar to the rational algebra I learn in a database management course csc343. 
 
-For example, given 'myIDs' is a table with column 'name'. 
+For example, given "myIDs" is a table with column "name". 
 I can do the in SQL (a database management language): 
 select <column name> 
 from <table name> 
