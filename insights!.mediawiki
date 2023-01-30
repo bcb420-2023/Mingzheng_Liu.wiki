@@ -11,12 +11,12 @@ Today is the day before our class in week 4. I am trying to write something to d
 
 Last week I took the R basic quiz and I had a feeling that some manipulation of the matrix or data.frame object is similar to the rational algebra I learn in a database management course csc343. 
 
-For example, given "myIDs" is a table with column "name". 
+For example, given <code>myIDs</code> is a table with column <code>name</code>. 
 I can do the in SQL (a database management language): 
-select <column name> 
-from <table name> 
-where <the condition that filter the result of selected rows>
+ select <column name> 
+ from <table name> 
+ where <the condition that filter the result of selected rows>
 
 I can do similar with R data.frame():
-<table name>$<column name>[which(<the condition to filter>)]
-e.g. myIDs$name[which(!is.na(myIDs$uID) & !is.na(myIDs$refID))]
+ <table name>$<column name>[which(<the condition to filter>)]
+e.g. <code> myIDs$name[which(!is.na(myIDs$uID) & !is.na(myIDs$refID))] </code>
