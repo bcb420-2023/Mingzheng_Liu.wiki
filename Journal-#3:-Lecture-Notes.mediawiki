@@ -31,13 +31,29 @@ __TOC__
 * Interpreting the results to understand the gene expression patterns and make inferences about biological processes and functions.
 
 '''Bulk RNASeq expression data'''
-
-
+* Multiple platforms 
+* types - short read (~95% of published RNASeq datasets), long read, direct read.
+* parameters taken into account
+** number of samples
+** sample preparation - oligo-dt enrichment which enrichs for the polyA tail or ribosomal RNA depletion
+** read depth - the target number of sequence reads for each sample (generally 10-30 million reads per sample)
+** read lengths - when using for differential expression we only need read lengths long enough to unambiguously identify a transcript. Anything more than that is extra 
+** single- vs paired-end reads - again with differential expression we only care about the read counts for a given transcript so optimizing read coverage with paired-end reads is extra that isn't required. (Often comes down to cost though)
+* # Alignment and Assembly
+* # Quantification
+* # Normalization and Filtering
 '''Single Cell RNAseq expression data'''
 
+* Specialized version of bulk RNASeq
+* Uses a lot of the same techonologies as bulk RNASeq - but on a much large scale For data check out the Single Cell portal - created by the broad Institute
+* Check out these great courses that go in depth with scRNASeq
+** https://github.com/broadinstitute/2019_scWorkshop 
+** https://scrnaseq-course.cog.sanger.ac.uk/website/index.html
 
 '''Protein Expression data using Mass spectrometry'''
+* Protein identification and quantification via Mass spectrometry
 
 == Conclusion ==
-* 
-* Next step: 
+* Various methods to describe the state of a cell in a gievn time. 
+* Bulk RNASeq data is recommended for assignment in BCB420 because of decent coverage, mature techonology, data usually reasonable size to analyze on your home computer
+* Next step: Go see assignment handout
