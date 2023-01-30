@@ -15,7 +15,7 @@ For example, given <code>myIDs</code> is a table with column <code>name</code>.
 I can do the in SQL (a database management language): 
  select <column name> 
  from <table name> 
- where <the condition that filter the result of selected rows>
+ where <the condition that filter the result of selected rows>;
 
 I can do similar with R data.frame():
  <table name>$<column name>[which(<the condition to filter>)]
