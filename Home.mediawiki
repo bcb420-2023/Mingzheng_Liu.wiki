@@ -16,7 +16,7 @@ __TOC__
 = Journal Pages =
 * [https://github.com/bcb420-2023/Mingzheng_Liu/wiki/Journal-%231:-Account-Set-Up #1 Account Set Up]
 * [https://github.com/bcb420-2023/Mingzheng_Liu/wiki/Journal-%232:-Docker #2 Docker]
-* [https://github.com/bcb420-2023/Mingzheng_Liu/wiki/Journal-%233:-Lecture-Notes-week3 #3 Lecture notes week 3]
+* [https://github.com/bcb420-2023/Mingzheng_Liu/wiki/Journal-%233:-Lecture-Notes-week3 #3 Lecture Notes Week 3]
 
 = Assignments =
-
+* [https://github.com/bcb420-2023/Mingzheng_Liu/wiki/Assignment-%231 Assignment 1:] Data set selection and initial Processing.
