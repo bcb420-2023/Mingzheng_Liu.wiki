@@ -7,11 +7,12 @@ First day to start documenting the course journal. This course is pretty similar
 Today is the Thursday of the second week of this semester. I am thinking to document my progress with this course. I did not do well in the mock quiz in class on Tuesday. I am thinking to go through the R material during the weekend or at least before the quiz next week. I am having some experience with the Docker. I found that a software that is outside this course but I have been using for my project since last semester offers an alternative way of installation that involves Docker. I thinking using it possibly will improve my experience with the Docker. I am going to have a try.
 
 = Jan 30th, 2023 =
-Today is the day before our class in week 4. I am trying to record something.
+Today is the day before our class in week 4. I am trying to write something to document my insight!
 
 Last week I took the R basic quiz and I had a feeling that some manipulation of the matrix or data.frame object is similar to the rational algebra I learn in a database management course csc343. 
+
 For example, given 'myIDs' is a table with column 'name'. 
-I can do the in SQL: 
+I can do the in SQL (a database management language): 
 select <column name> 
 from <table name> 
 where <the condition that filter the result of selected rows>
