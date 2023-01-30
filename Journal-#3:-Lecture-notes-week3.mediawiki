@@ -1,0 +1,15 @@
+__TOC__
+= Prepare =
+== Objective ==
+* To learn from the lecture of week 3 about measuring expression data.
+* know different platform.
+* getting start on assignment #1.
+== Duration ==
+* Time estimated 2 h; taken 2 h;
+* Date started: Jan 30th
+* Date completed: Jan 30th
+= Content =
+
+== Conclusion ==
+* 
+* Next step: 
