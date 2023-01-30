@@ -24,6 +24,11 @@ __TOC__
 # interpret
 == Type of expression data ==
 '''Microarray expression data'''
+* Preparing and labeling of RNA samples from the target cells/tissues
+* Hybridizing the labeled RNA sample to a microarray slide that contains multiple probes for specific genes
+* Scanning the microarray slide to measure the fluorescence intensity of each probe, representing the amount of mRNA produced from the corresponding gene
+* Analyzing the data to compare the gene expression levels between samples or conditions
+* Interpreting the results to understand the gene expression patterns and make inferences about biological processes and functions.
 
 '''Bulk RNASeq expression data'''
 
