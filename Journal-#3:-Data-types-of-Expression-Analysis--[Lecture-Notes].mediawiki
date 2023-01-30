@@ -39,9 +39,9 @@ __TOC__
 ** read depth - the target number of sequence reads for each sample (generally 10-30 million reads per sample)
 ** read lengths - when using for differential expression we only need read lengths long enough to unambiguously identify a transcript. Anything more than that is extra 
 ** single- vs paired-end reads - again with differential expression we only care about the read counts for a given transcript so optimizing read coverage with paired-end reads is extra that isn't required. (Often comes down to cost though)
-* # Alignment and Assembly
-* # Quantification
-* # Normalization and Filtering
+* STEP1: Alignment and Assembly
+* STEP2: Quantification
+* STEP3: Normalization and Filtering
 '''Single Cell RNAseq expression data'''
 
 * Specialized version of bulk RNASeq
