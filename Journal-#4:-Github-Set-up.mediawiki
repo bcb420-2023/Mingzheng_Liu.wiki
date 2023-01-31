@@ -38,11 +38,11 @@ The [https://levelup.gitconnected.com/fix-password-authentication-github-3395e57
 
 * Step 3: Test that it works
 
-** Run on terminal:
- $ git push -u origin main
+** Run on terminal: <code> $ git push -u origin main </code>
 ** Got message:
  branch 'main' set up to track 'origin/main'.
  Everything up-to-date
+
 * Step 4: Test git add, commit, push
  $ git add test.R
  $ git commit -m "test"
