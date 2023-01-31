@@ -8,6 +8,7 @@ __TOC__
 * Date started: Jan 31th
 * Date completed: Jan 31th
 = Content =
+== Problem finding ==
 * I found that I have a issue when using the github to connect to my local PC.
 The error message on terminal:
  $ git push -U origin main
@@ -16,10 +17,11 @@ The error message on terminal:
  remote: Support for password authentication was removed on August 13, 2021. Please use a personal access token instead.
  remote: Please see https://github.blog/2020-12-15-token-authentication-requirements-for-git-operations/ for more information.
  fatal: Authentication failed for 'https://github.com/<username>/repo-name.git/'
-
+== Reasoning ==
 * Reason why I got this error message:
 " In July 2020, GitHub announced their intent to require users to use token-based authentication in order to perform certain (authenticated) Git operations. Going forward and as of the 13th of August 2021, account passwords are no longer accepted when authenticating with the REST API. " (by Giorgos Myrianthous)
 
+== Token generating and git configuring ==
 [https://levelup.gitconnected.com/fix-password-authentication-github-3395e579ce74 The solution] provided by Giorgos Myrianthous:
 
 * Step 1: Create Access Token on GitHub
