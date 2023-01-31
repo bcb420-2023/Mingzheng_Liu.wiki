@@ -40,7 +40,6 @@ The [https://levelup.gitconnected.com/fix-password-authentication-github-3395e57
 
 ** Run on terminal:
  $ git push -u origin main
-
 ** Got message:
  branch 'main' set up to track 'origin/main'.
  Everything up-to-date
