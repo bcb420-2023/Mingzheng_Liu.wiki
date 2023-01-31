@@ -25,23 +25,23 @@ The error message on terminal:
 The [https://levelup.gitconnected.com/fix-password-authentication-github-3395e579ce74 solution] provided by Giorgos Myrianthous:
 
 * Step 1: Create Access Token on GitHub
-On my github, go to:
+** On my github, go to:
 
-'''Settings -> Developer Settings -> Personal access tokens -> Generate new token'''
+** '''Settings -> Developer Settings -> Personal access tokens -> Generate new token'''
 
-'''make sure to copied the token generated'''
+** '''make sure to copied the token generated'''
 
 * Step 2: Change the remote URL
 
-Run on terminal:
+** Run on terminal:
  $ git remote set-url origin https://<my personal token generated on step 1>@github.com/bcb420-2023/Mingzheng_Liu
 
 * Step 3: Test that it works
 
-Run on terminal:
+** Run on terminal:
  $ git push -u origin main
 
-Got message:
+** Got message:
  branch 'main' set up to track 'origin/main'.
  Everything up-to-date
 * Step 4: Test git add, commit, push
