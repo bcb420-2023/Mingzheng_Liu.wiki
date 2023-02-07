@@ -17,6 +17,7 @@ __TOC__
 * [https://github.com/bcb420-2023/Mingzheng_Liu/wiki/Journal-%231:-Account-Set-Up #1 Account Set Up]
 * [https://github.com/bcb420-2023/Mingzheng_Liu/wiki/Journal-%232:-Docker #2 Docker]
 * [https://github.com/bcb420-2023/Mingzheng_Liu/wiki/Journal-%233:-Lecture-Notes-week3 #3 Lecture Notes Week 3]
+* [https://github.com/bcb420-2023/Mingzheng_Liu/wiki/Journal-%234:-Github-Set-up #4 GitHub Set-up]
 
 = Assignments =
 * [https://github.com/bcb420-2023/Mingzheng_Liu/wiki/Assignment-%231 Assignment 1:] Data set selection and initial Processing.
