@@ -22,4 +22,4 @@ I can do similar with R data.frame():
 e.g. <code> myIDs$name[which(!is.na(myIDs$uID) & !is.na(myIDs$refID))] </code>
 
 = Feb 7th, 2023 =
-The quiz mark is released, and I feel like this course is too hard for me. I do not know the meaning to memorize the syntax of the R basics. Besides, it this really the basics? When I do coding, what I usually do is holding a reference for the syntax and do what I can do with the code. I also do not get the meaning that a quiz that counts 20% of the final grade that on some content that is even not taught in this course. The schema is kind of unfair. Did not feel any joy when doing this course.
+The quiz mark is released, and I feel like this course is too hard for me. I do not know the meaning to memorize the syntax of the R basics. Besides, it this really the basics? When I do coding, what I usually do is holding a reference for the syntax and do what I can do with the code. I also do not get the meaning that a quiz that counts 20% of the final grade that on some content that is even not taught in this course. The schema is kind of unfair. Do not feel any joy when doing this course.
