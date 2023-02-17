@@ -41,5 +41,6 @@ Data exploration and data normalization is documented as in [https://htmlpreview
   ** One of the reasons for variation in the abundance of a given gene is due to the biological causes resulting from the given conditions being compared.
   ** Another cause for variation in gene abundance is due to technical causes, such as measurement error or uncertainty that can be introduced by the sequencing technology used.
 == Conclusion ==
+* RNA raw expression data processing involves quality control, preprocessing, alignment, normalization, and statistical analysis. Proper handling of replicates can help ensure that the data is accurately and reliably analyzed, leading to meaningful and robust results.
 
-* Next step: 
+* Next step: Go check week 6 content.
