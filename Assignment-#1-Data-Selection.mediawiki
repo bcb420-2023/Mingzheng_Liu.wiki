@@ -23,10 +23,23 @@ Data exploration and data normalization is documented as in [https://htmlpreview
 ===The introduction of EdgeR package===
 * Filter lowly expressed genes: edgeR filters out genes that have low expression levels across all samples to reduce the number of false positives in differential expression analysis.
 * Count normalization: Raw RNA-seq counts are often subject to systematic biases, such as differences in library size, sequencing depth, or gene length. edgeR uses a normalization method called "trimmed mean of M-values" (TMM) to adjust for these biases and normalize the count data.
-* Interpretation of BoxDensity plot
+* Interpretation of Boxplot and Density plot
 
-
-
+=== Apply Normalization===
+* weighted Trimmed Mean of M-values (TMM) normalization
+* This TMM normalization can be done using the edgeR package by a following steps:
+  1. Estimate the library sizes for each sample using the `estimaSizeFactors` function to calculates the scaling factor for each sample based on the total number of counts.
+  2. Apply TMM normalization to the `DGEList` object using the `calcNormFactors` function, which calculates the normalization factors based on the median ratio of the M-values of each gene between two samples after removing the most differentially expressed genes.
+  3. Calculate the normalized counts using the `cpm` function with the argument `normalized.lib.sizes=TRUE`, which scales the counts by the library size normalization factors.
+=== MDS plots ===
+* This MDS plot visualizes the similarities and differences between samples based on their gene expression profiles.
+=== Dispersion ===
+* The dispersion measures the degree of biological variability in the data. 
+* There are two types of dispersion as common and tagwise dispersion. Common dispersion calculates a common dispersion value for all genes, while the tagwise method calculates gene-specific dispersions.
+* Dispersion can be visualized using a mean-varian relationship.
+* There are two levels of variations in an RNASeq experiment: 
+  ** One of the reasons for variation in the abundance of a given gene is due to the biological causes resulting from the given conditions being compared.
+  ** Another cause for variation in gene abundance is due to technical causes, such as measurement error or uncertainty that can be introduced by the sequencing technology used.
 == Conclusion ==
 
 * Next step: 
