@@ -3,12 +3,14 @@ __TOC__
 = Prepare =
 '''Data set selection and initial Processing'''
 == Objective ==
-* 
-* 
+* To prepared a dataset for late assignment.
+* To understand the use of GEO database (lecture 3)
+* To understand the commonly used methods for the RNA-seq expression dat preprocessing (lecture 4)
+* To understand identifier mapping and normalization (lecture 5)
 == Duration ==
-* Time estimated 5 days; taken  h;
+* Time estimated 5 days; taken 7 days;
 * Date started: Jan 30th
-* Date completed: Jan th
+* Date completed: Feb 16th
 = Content =
 
 
