@@ -38,8 +38,8 @@ Data exploration and data normalization is documented as in [https://htmlpreview
 * There are two types of dispersion as common and tagwise dispersion. Common dispersion calculates a common dispersion value for all genes, while the tagwise method calculates gene-specific dispersions.
 * Dispersion can be visualized using a mean-varian relationship.
 * There are two levels of variations in an RNASeq experiment: 
-  ** One of the reasons for variation in the abundance of a given gene is due to the biological causes resulting from the given conditions being compared.
-  ** Another cause for variation in gene abundance is due to technical causes, such as measurement error or uncertainty that can be introduced by the sequencing technology used.
+** One of the reasons for variation in the abundance of a given gene is due to the biological causes resulting from the given conditions being compared.
+** Another cause for variation in gene abundance is due to technical causes, such as measurement error or uncertainty that can be introduced by the sequencing technology used.
 == Conclusion ==
 * RNA raw expression data processing involves quality control, preprocessing, alignment, normalization, and statistical analysis. Proper handling of replicates can help ensure that the data is accurately and reliably analyzed, leading to meaningful and robust results.
 
