@@ -13,12 +13,17 @@ __TOC__
 * Date completed: Feb 16th
 = Content =
 == Data Selection ==
-* A demonstration of using GEO database as in lecture 3 is documented in [https://github.com/bcb420-2023/Mingzheng_Liu/wiki/Journal-%233:-Data-types-of-Expression-Analysis--%5BLecture-Notes%5D lecture 3 notes] 
+* A demonstration of using GEO database as in lecture 3 is documented in [https://htmlpreview.github.io/?https://github.com/bcb420-2023/Mingzheng_Liu/blob/main/LecNotes/Lec3Notes.html lecture 3 notes] 
 * For the searching of my own dataset, it is associated with a lecture I attend outside of the class. I learned about the research done by Dr. Rosenblum from SickKids about the HH-GLI signal pathing in kidney development and the possible treatment via the increase of TGFbeta signaling. 
 * I read the research paper to find the associated dataset [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE103923 GSE103923].
 * This study uses a mouse model with a deletion of the hedgehog intracellular effector Smoothened (Smo) in the cortical stroma, a connective tissue that surrounds the developing kidney. The researchers found that the removal of Smo resulted in an abnormal renal capsule, an expanded nephron progenitor domain, and a decrease in nephron number due to a block in epithelialization, or the process by which cells become specialized epithelial cells that form the nephron.
 
-== Data Cleaning ==
+== Data Cleaning & Normalization ==
+Data exploration and data normalization is documented as in [https://htmlpreview.github.io/?https://github.com/bcb420-2023/Mingzheng_Liu/blob/main/LecNotes/Lec4&5Notes.html Lecture 4].
+===The introduction of EdgeR package===
+* Filter lowly expressed genes: edgeR filters out genes that have low expression levels across all samples to reduce the number of false positives in differential expression analysis.
+* Count normalization: Raw RNA-seq counts are often subject to systematic biases, such as differences in library size, sequencing depth, or gene length. edgeR uses a normalization method called "trimmed mean of M-values" (TMM) to adjust for these biases and normalize the count data.
+* Interpretation of BoxDensity plot
 
 
 
