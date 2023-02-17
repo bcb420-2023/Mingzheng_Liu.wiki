@@ -13,7 +13,12 @@ __TOC__
 * Date completed: Feb 16th
 = Content =
 == Data Selection ==
-A demonstration of using GEO database is documented in [https://github.com/bcb420-2023/Mingzheng_Liu/wiki/Journal-%233:-Data-types-of-Expression-Analysis--%5BLecture-Notes%5D lecture 3 notes] 
+* A demonstration of using GEO database as in lecture 3 is documented in [https://github.com/bcb420-2023/Mingzheng_Liu/wiki/Journal-%233:-Data-types-of-Expression-Analysis--%5BLecture-Notes%5D lecture 3 notes] 
+* For searching of my own dataset, it is associated with a lecture I attend outside of the class. I learnt about the research done by Dr. Rosenblum from SickKids about the HH-GLI signal pathing in kidney development and the possible treatment via the TGFbeta. 
+* I read the research paper to find the associated dataset [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE103923 GSE103923].
+* This study uses a mouse model with a deletion of the hedgehog intracellular effector Smoothened (Smo) in the cortical stroma, a connective tissue that surrounds the developing kidney. The researchers found that the removal of Smo resulted in an abnormal renal capsule, an expanded nephron progenitor domain, and a decrease in nephron number due to a block in epithelialization, or the process by which cells become specialized epithelial cells that form the nephron.
+
+== Data Cleaning ==
 
 
 
