@@ -3,7 +3,7 @@ __TOC__
 = Prepare =
 '''Data set selection and initial Processing'''
 == Objective ==
-* To prepared a dataset for late assignment.
+* To prepared a dataset for late assignments.
 * To understand the use of GEO database (lecture 3)
 * To understand the commonly used methods for the RNA-seq expression dat preprocessing (lecture 4)
 * To understand identifier mapping and normalization (lecture 5)
@@ -12,6 +12,9 @@ __TOC__
 * Date started: Jan 30th
 * Date completed: Feb 16th
 = Content =
+== Data Selection ==
+A demonstration of using GEO database is documented in [https://github.com/bcb420-2023/Mingzheng_Liu/wiki/Journal-%233:-Data-types-of-Expression-Analysis--%5BLecture-Notes%5D lecture 3 notes] 
+
 
 
 == Conclusion ==
