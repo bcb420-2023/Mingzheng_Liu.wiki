@@ -8,46 +8,15 @@ __TOC__
 * Date started: Jan 31th
 * Date completed: Jan 31th
 = Content =
-== Problem finding ==
-* I found that I have a issue when using the github to connect to my local PC.
-The error message on terminal:
- $ git push -U origin main
- Username for 'https://github.com': <username>
- Password for 'https://your-username@github.com': 
- remote: Support for password authentication was removed on August 13, 2021. Please use a personal access token instead.
- remote: Please see https://github.blog/2020-12-15-token-authentication-requirements-for-git-operations/ for more information.
- fatal: Authentication failed for 'https://github.com/<username>/repo-name.git/'
-== Reasoning ==
-* Reason why I got this error message:
-" In July 2020, GitHub announced their intent to require users to use token-based authentication in order to perform certain (authenticated) Git operations. Going forward and as of the 13th of August 2021, account passwords are no longer accepted when authenticating with the REST API. " (by Giorgos Myrianthous)
+=== What sort of data is it? What sort of information does it offer us?===
+* 
+=== When and where was it published? Was it published?===
 
-== Token generating and git configuring ==
-The [https://levelup.gitconnected.com/fix-password-authentication-github-3395e579ce74 solution] provided by Giorgos Myrianthous:
-
-* Step 1: Create Access Token on GitHub
-** On my github, go to:
-
-** '''Settings -> Developer Settings -> Personal access tokens -> Generate new token'''
-
-** '''make sure to copied the token generated'''
-
-* Step 2: Change the remote URL
-
-** Run on terminal:
- $ git remote set-url origin https://<my personal token generated on step 1>@github.com/bcb420-2023/Mingzheng_Liu
-
-* Step 3: Test that it works
-
-** Run on terminal: <code> $ git push -u origin main </code>
-** Got message:
- branch 'main' set up to track 'origin/main'.
- Everything up-to-date
-
-* Step 4: Test git add, commit, push
- $ git add test.R
- $ git commit -m "test"
- $ git push
-
+=== Is this annotation set updated regularly or is it a static source?===
+=== Where can I find this data? ===
+* (link to the download web address or ftp site or publication where it can be found)
+=== How is the data formatted and released? Does it exist in some sort of standard file format?===
+=== What identifiers are associated with these annotations?===
 == Conclusion ==
 * The issue is fixed
 * Next step: Keep working on assignment 1
