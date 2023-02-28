@@ -10,27 +10,27 @@ __TOC__
 * Date completed: Feb 28th
 = Content =
 # What sort of data is it? What sort of information does it offer us?
-* [https://www.gencodegenes.org/ GENCODE] is a gene annotation project that provides a set of annotations for the human genome. The types of data and information it provides including Gene structure, Alternative splicing, Non-coding RNAs, Protein domains, Functional annotations
+[https://www.gencodegenes.org/ GENCODE] is a gene annotation project that provides a set of annotations for the human genome. The types of data and information it provides including Gene structure, Alternative splicing, Non-coding RNAs, Protein domains, Functional annotations
 
 # When and where was it published? Was it published?
-* GENCODE is a collaborative project between the European Bioinformatics Institute (EBI) and the Wellcome Sanger Institute. The first release of the GENCODE annotation was published in 2007, and subsequent updates have been released periodically since then. The most recent release (as today of Teb 28) was GENCODE version 43, which was released in February 2023.
+GENCODE is a collaborative project between the European Bioinformatics Institute (EBI) and the Wellcome Sanger Institute. The first release of the GENCODE annotation was published in 2007, and subsequent updates have been released periodically since then. The most recent release (as today of Teb 28) was GENCODE version 43, which was released in February 2023.
 
 # Is this annotation set updated regularly or is it a static source?
-* GENCODE is regularly updated to reflect new information and improvements in gene annotation. The project aims to provide the most accurate and comprehensive annotation of the human genome, so updates are released periodically as new data become available.
+GENCODE is regularly updated to reflect new information and improvements in gene annotation. The project aims to provide the most accurate and comprehensive annotation of the human genome, so updates are released periodically as new data become available.
 
 # Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
-* [https://www.gencodegenes.org/human/release_43.html link to the download web of release 43]
+[https://www.gencodegenes.org/human/release_43.html link to the download web of release 43]
 
 # How is the data formatted and released? Does it exist in some sort of standard file format?
-* GENCODE annotations are released in standard file formats that are widely used in genomics research. The main file formats used for GENCODE annotations are GTF (Gene Transfer Format) and GFF3 (General Feature Format version 3). GENCODE annotations are also available in other file formats, such as BED, FASTA, and BAM.
+GENCODE annotations are released in standard file formats that are widely used in genomics research. The main file formats used for GENCODE annotations are GTF (Gene Transfer Format) and GFF3 (General Feature Format version 3). GENCODE annotations are also available in other file formats, such as BED, FASTA, and BAM.
 
 # What identifiers are associated with these annotations?
 * some most commonly used identifiers in GENCODE annotations:
-* Ensembl gene and transcript IDs
-* RefSeq gene and transcript IDs
-* UniProt protein IDs
-* HGNC gene symbols
-* Entrez gene IDs
+** Ensembl gene and transcript IDs
+** RefSeq gene and transcript IDs
+** UniProt protein IDs
+** HGNC gene symbols
+** Entrez gene IDs
 
 == Conclusion ==
 * Know a gene annotation resources
