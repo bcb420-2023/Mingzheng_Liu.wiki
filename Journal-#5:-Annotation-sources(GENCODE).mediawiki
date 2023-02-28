@@ -19,7 +19,7 @@ __TOC__
 * GENCODE is regularly updated to reflect new information and improvements in gene annotation. The project aims to provide the most accurate and comprehensive annotation of the human genome, so updates are released periodically as new data become available.
 
 # Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
-* [https://www.gencodegenes.org/human/release_43.html link to the download web]
+* [https://www.gencodegenes.org/human/release_43.html link to the download web of release 43]
 
 # How is the data formatted and released? Does it exist in some sort of standard file format?
 * GENCODE annotations are released in standard file formats that are widely used in genomics research. The main file formats used for GENCODE annotations are GTF (Gene Transfer Format) and GFF3 (General Feature Format version 3). GENCODE annotations are also available in other file formats, such as BED, FASTA, and BAM.
