@@ -19,7 +19,7 @@ __TOC__
 Run g:profiler enrichment analysis using the given [https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt gene list].
 * Data sources : Reactome, Go biologoical process, and Wiki pathways
 * Multiple hypothesis testing - Benjamini hochberg
-Step 1: query set-up
+===Step 1: query set-up===
 * using the given [https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt gene list]
 * Set '''Advanced options''' -> '''Significance threshold''' -> '''Benjamini-Hochberg FDR'''
 * In '''Data sources''' select:
@@ -27,7 +27,7 @@ Step 1: query set-up
 ** Go biological process
 ** Wiki pathways
 
-Step 2: interpretation
+===Step 2: interpretation===
 
 1. What is the top term returned in each data source?
 * '''GO:BP:''' GO:0002376 immune system process 
@@ -36,12 +36,12 @@ Step 2: interpretation
 
 2. How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and  number of genes in your query that are also in your term)
 * '''GO:0002376 immune system process:''' 2683 
-* ''''REAC:R-HSA-168256 Immune System:''' 2041
+* '''REAC:R-HSA-168256 Immune System:''' 2041
 * '''WP:WP3945 TYROBP causal network in microglia:''' 60
 
 3. How many genes from our query are found in the above genesets?
 * '''GO:0002376 immune system process:''' 287 
-* ''''REAC:R-HSA-168256 Immune System:''' 217
+* '''REAC:R-HSA-168256 Immune System:''' 217
 * '''WP:WP3945 TYROBP causal network in microglia:''' 27
 
 4. Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
