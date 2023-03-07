@@ -8,8 +8,8 @@ __TOC__
 * Date started: Mar 7th
 * Date completed: Mar 7th
 = Content =
-== what is [https://biit.cs.ut.ee/gprofiler/gost g:profiler] ==
-* a bioinformatics tool that allows researchers to analyze and interpret large-scale biological data.
+== what is g:profiler==
+* [https://biit.cs.ut.ee/gprofiler/gost g:profiler] is a bioinformatics tool that allows researchers to analyze and interpret large-scale biological data.
 * a web-based application does:
 ** gene ontology analysis
 ** pathway analysis
@@ -29,6 +29,7 @@ Step 1: query set-up
 Step 2: interpretation
 1. What is the top term returned in each data source?
 * 1 GO:BP GO:0002376 immune system process 3.365×10-152
+
 2. How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click * on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and  number of genes in your query that are also in your term)
 
 * How many genes from our query are found in the above genesets?
