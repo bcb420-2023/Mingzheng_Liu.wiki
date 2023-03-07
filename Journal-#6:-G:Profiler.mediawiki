@@ -41,15 +41,17 @@ Step 2: interpretation
 
 3. How many genes from our query are found in the above genesets?
 * '''GO:0002376 immune system process:''' 287 
-* ''''REAC:R-HSA-168256 Immune System:''' 2041
-* '''WP:WP3945 TYROBP causal network in microglia:''' 60
+* ''''REAC:R-HSA-168256 Immune System:''' 217
+* '''WP:WP3945 TYROBP causal network in microglia:''' 27
 
 4. Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
+* Yes, the result of the GO:BP and REAC changed. WP stays the same since the top one has only 60 terms.
 
 5. Which of the 4 ovarian cancer expression subtypes do you think this list represents?
+* The 4 ovarian cancre expression subtypes are high-grade serous, clear cell, endometrioid, and mucinous. This gene list is not specific to any of these subtypes since they are not highly differentially expressed in ovarian cancer. This gene list is more like a immunoreactive subtype since most of the result are associated with immune response.
 
 6. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
-
+* To be finished...
 == Conclusion ==
-* Know how to do G:Profiler analysis.
+* Know how to run G:Profiler online query analysis.
 * Next step: Start working on Assignment 2 content
