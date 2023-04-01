@@ -30,6 +30,13 @@ ORA stands for Over-Representation Analysis, which is a computational method use
 * ORA is commonly used in gene expression analysis and is particularly useful for identifying biological pathways and processes that are associated with a particular phenotype or disease. The method involves comparing the frequency of genes in a predefined set (e.g., a curated set of genes associated with a specific biological process or pathway) to the frequency of those genes in a list of differentially expressed genes.
 * The statistical significance of the over-representation is usually assessed using a hypergeometric test or a Fisher's exact test. 
 * ORA is particularly useful for analyzing small datasets or datasets where gene expression changes are expected to be limited to a specific pathway or process.
+* Thresholded ORA (T-ORA) is a variation of Over-Representation Analysis (ORA) that involves applying a fold-change or statistical significance threshold to the list of differentially expressed genes before performing the ORA analysis.
+** only the genes that meet a certain threshold of differential expression (e.g., a fold-change of 2 or a p-value of 0.05) are included in the analysis.
+* How to perform ORA?
+** Select a predefined gene set & Define a background gene set
+** Perform a statistical test: Use a statistical test, such as the hypergeometric test or Fisher's exact test, to determine whether the predefined gene set is overrepresented in the differentially expressed genes compared to the background gene set. The test compares the number of genes in the predefined gene set that are differentially expressed to the number of genes in the background gene set that are differentially expressed.
+** Correct for multiple testing: Correct for multiple testing to avoid false positive results due to the large number of gene sets being tested. Common methods include Bonferroni correction, False Discovery Rate (FDR) control, and Benjamini-Hochberg correction. We choose to use FDR in A2.
+** Biological interpretation: Interpret the results of the ORA to identify biological pathways and processes that are associated with the differentially expressed genes. This can be done using methods such as gene ontology analysis, pathway analysis, and functional enrichment analysis. We choose to use gene ontology analysis in A2.
 
 == g:profiler ==
 The use the g:profiler: [https://github.com/bcb420-2023/Mingzheng_Liu/wiki/Journal-%236:-G:Profiler Journal 6]
