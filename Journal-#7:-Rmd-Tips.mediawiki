@@ -13,6 +13,7 @@ __TOC__
 * [https://yihui.org/knitr/ More tips: ]
 == Problem encountered ==
 Typo of `bibliographt` instead of `bibliography`, resulting my lec7.bib do not work, so I didnt use bibtext reference in A2.
+I am blind, I wish there is auto-correction in R.
 
 == Conclusion ==
 * Know some rmd tips
