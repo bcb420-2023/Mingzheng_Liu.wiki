@@ -10,9 +10,20 @@ __TOC__
 * Date started: Mar 7th
 * Date completed: Mar 14th
 = Content =
+== Rank the genes by differential expression ==
+Conduct differential expression analysis
+* Differential expression analysis is a common analysis in genomics that compares gene expression levels between two or more biological conditions or groups. Here are the general steps for conducting differential expression analysis:
+** 1. Data preprocessing: This includes quality control, filtering, normalization, and gene annotation of the raw gene expression data.
+
+** 2. Statistical analysis: Use a suitable statistical method to identify genes that are differentially expressed between the conditions or groups being compared. Popular statistical methods include t-tests, ANOVA, and linear models.
+
+** 3. Multiple testing correction: Correct for multiple testing to avoid false positive results due to the large number of genes being tested. Common methods include Bonferroni correction, False Discovery Rate (FDR) control, and Benjamini-Hochberg correction.
+
+** 4. Biological interpretation: Interpret the results of the differential expression analysis to identify biological pathways and processes that are associated with the differences in gene expression between the conditions or groups. This can be done using methods such as gene ontology analysis, pathway analysis, and functional enrichment analysis.
+
+== g:profiler ==
 The use the g:profiler: [https://github.com/bcb420-2023/Mingzheng_Liu/wiki/Journal-%236:-G:Profiler Journal 6]
 
 == Conclusion ==
 * rank gene expression level to make a heat map is so cool
-
-* Next step: Go check lecture content
+* Next step: Go check lecture 8 content
