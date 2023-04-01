@@ -28,7 +28,7 @@ The quiz mark is released, and I feel like this course is too hard for me. I do 
 Time really flies. I dont have a good habit of keep track of things, but i do feel like i need to write something down. I was taking another physiology advanced lab course PSL374 at the same time. I met our instructor Dr. Cox there, who is responsible for RNA analysis lab using bioinformatics tools. We are about to touch the stuff of how to use cell expression data to build an interaction map. I am kinda reaaly excited about it! 
 I also found that the feeling to be sitting in an actually classroom and study is good. And his lecture style is funny and easy to follow. 
 
-= Mar 25th, 2023 =
+= Apr 1st, 2023 =
 Gain a strong interest in GWAS.
 * GSEA stands for Gene Set Enrichment Analysis, which is a computational method used to determine whether a predefined set of genes shows statistically significant differences between two biological states (e.g., healthy versus diseased tissue). The method was first described in a paper by Subramanian et al. in 2005.
 * The GSEA algorithm works by first ranking all genes based on their differential expression between the two states being compared. Then, for each predefined gene set, the algorithm calculates an enrichment score (ES), which measures the degree to which the genes in the set are overrepresented at the top or bottom of the ranked list. A permutation test is used to assess the statistical significance of the ES for each gene set.
