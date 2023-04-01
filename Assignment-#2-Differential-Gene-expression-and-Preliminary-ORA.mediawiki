@@ -33,7 +33,7 @@ ORA stands for Over-Representation Analysis, which is a computational method use
 
 == g:profiler ==
 The use the g:profiler: [https://github.com/bcb420-2023/Mingzheng_Liu/wiki/Journal-%236:-G:Profiler Journal 6]
-s
+
 == Rmd tips ==
 Tips for Rmd: [https://github.com/bcb420-2023/Mingzheng_Liu/wiki/Journal-%237:-Rmd-Tips Journal 7]
 
