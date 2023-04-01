@@ -1,0 +1,19 @@
+__TOC__
+= Prepare =
+== Objective ==
+* To know some rmd tips (TOC, code chunk, bib)
+== Duration ==
+* Time estimated 1 h; taken 1 h;
+* Date started: Mar 20th
+* Date completed: Mar 30th
+= Content =
+* Check [https://htmlpreview.github.io/?https://github.com/bcb420-2023/Mingzheng_Liu/blob/main/LecNotes/Lec7Notes.html Lec7Notes]
+== Extra Reading: ==
+* [https://www.rstudio.com/wp-content/uploads/2015/02/rmarkdown-cheatsheet.pdf cheatsheet]
+* [https://yihui.org/knitr/ More tips: ]
+== Problem encountered ==
+Typo of `bibliographt` instead of `bibliography`, resulting my lec7.bib do not work, so I didnt use bibtext reference in A2.
+
+== Conclusion ==
+* Know some rmd tips
+* Next step: Start working on Assignment 3
