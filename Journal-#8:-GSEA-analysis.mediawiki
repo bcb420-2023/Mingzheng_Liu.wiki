@@ -25,4 +25,4 @@ How many genes in its leading edge?
 What is the top gene associated with this geneset.
 == Conclusion ==
 * Know how to run G:Profiler online query analysis.
-* Next step: Start working on Assignment 2 content
+* Next step: Start working on Assignment 3 content
