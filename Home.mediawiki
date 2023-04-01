@@ -22,4 +22,4 @@ __TOC__
 = Assignments =
 * [https://github.com/bcb420-2023/Mingzheng_Liu/wiki/Assignment-%231-Data-Selection Assignment 1: Data Set Selection and Initial Processing.]
 * [https://github.com/bcb420-2023/Mingzheng_Liu/wiki/Assignment-%232-Differential-Gene-expression-and-Preliminary-ORA Assignment 2: DDifferential Gene expression and Preliminary ORA.]
-
+* [https://github.com/bcb420-2023/Mingzheng_Liu/wiki/Assignment-%233:-Data-set-Pathway-and-Network-Analysis Assignmen 3: Data set Pathway and Network Analysis]
