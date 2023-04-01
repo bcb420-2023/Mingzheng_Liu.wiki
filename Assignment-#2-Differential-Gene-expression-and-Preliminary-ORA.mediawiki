@@ -10,10 +10,10 @@ __TOC__
 * Date started: Mar 7th
 * Date completed: Mar 14th
 = Content =
-== Rank the genes by differential expression ==
+== Differential Expression Analysis ==
 Conduct differential expression analysis
 * Differential expression analysis is a common analysis in genomics that compares gene expression levels between two or more biological conditions or groups. Here are the general steps for conducting differential expression analysis:
-** 1. Data preprocessing: This includes quality control, filtering, normalization, and gene annotation of the raw gene expression data.
+** 1. Data preprocessing: This includes quality control, filtering, normalization, and gene annotation of the raw gene expression data, which we have done in assignment 1.
 
 ** 2. Statistical analysis: Use a suitable statistical method to identify genes that are differentially expressed between the conditions or groups being compared. Popular statistical methods include t-tests, ANOVA, and linear models.
 
@@ -21,8 +21,21 @@ Conduct differential expression analysis
 
 ** 4. Biological interpretation: Interpret the results of the differential expression analysis to identify biological pathways and processes that are associated with the differences in gene expression between the conditions or groups. This can be done using methods such as gene ontology analysis, pathway analysis, and functional enrichment analysis.
 
+* Note that several software tools and packages are available for performing differential expression analysis, including DESeq2, edgeR, limma, and NOISeq. We choose to use edgeR.
+
+** The library EdgeR creates a complex data object called a DGEList to hold the count table of data, the annotation of the genes and the annotation of the samples. This is a differential gene expression list. It stores all the information in one data object with links between the data tables. Counts are the counts of the gene expression. genes are the annotation of the detected genes and samples is the annotation of the sample (organ, age, genotype etc. anything you want). Several other positions in the list hold normalization statistics and transformed versions of the tables.
+
+== Thresholded over-representation analysis (ORA) ==
+ORA stands for Over-Representation Analysis, which is a computational method used to determine whether a predefined set of genes is overrepresented in a list of genes that have been identified as differentially expressed or otherwise biologically relevant.
+* ORA is commonly used in gene expression analysis and is particularly useful for identifying biological pathways and processes that are associated with a particular phenotype or disease. The method involves comparing the frequency of genes in a predefined set (e.g., a curated set of genes associated with a specific biological process or pathway) to the frequency of those genes in a list of differentially expressed genes.
+* The statistical significance of the over-representation is usually assessed using a hypergeometric test or a Fisher's exact test. 
+* ORA is particularly useful for analyzing small datasets or datasets where gene expression changes are expected to be limited to a specific pathway or process.
+
 == g:profiler ==
 The use the g:profiler: [https://github.com/bcb420-2023/Mingzheng_Liu/wiki/Journal-%236:-G:Profiler Journal 6]
+s
+== Rmd tips ==
+Tips for Rmd: [https://github.com/bcb420-2023/Mingzheng_Liu/wiki/Journal-%237:-Rmd-Tips Journal 7]
 
 == Conclusion ==
 * rank gene expression level to make a heat map is so cool
