@@ -15,7 +15,8 @@ Given the ranked list comparing mesenchymal and immunoreactive ovarian cancer su
 * maximum geneset size of 200
 * minimum geneset size of 15
 * gene set permutation
-
+=== Problems Encountered ===
+* choose to download the GSEA v4.3.2 for the command line (all platforms). I chose to download the one for Mac, which results the 
 GSEA: check [https://htmlpreview.github.io/?https://github.com/bcb420-2023/Mingzheng_Liu/blob/main/Homework/GSEA.html htmlViewer]
 == Questions ==
 1. Explain the reasons for using each of the above parameters.
