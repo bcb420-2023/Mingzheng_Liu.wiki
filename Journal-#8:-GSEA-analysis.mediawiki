@@ -10,14 +10,14 @@ __TOC__
 == Practise using GSEA ==
 === Prepare ===
 Given the ranked list comparing mesenchymal and immunoreactive ovarian cancer subtypes(mesenchymal genes have positive scores, immunoreactive have negative scores). perform a GSEA preranked analysis using the following parameters:
-* [https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk mesenchymal vs immuno rank fileLinks to an external site.]
-* genesets from the [http://download.baderlab.org/EM_Genesets/ baderlab genesetLinks to an external site.] collection from March 1, 2021 containing GO biological process, no IEA and pathways.
+* [https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk mesenchymal vs immuno rank file (Links to an external site)]
+* genesets from the [http://download.baderlab.org/EM_Genesets/ baderlab geneset (Links to an external site)] collection from March 1, 2021 containing GO biological process, no IEA and pathways.
 * maximum geneset size of 200
 * minimum geneset size of 15
 * gene set permutation
 === Problems Encountered ===
-* choose to download the [https://www.gsea-msigdb.org/gsea/downloads.jsp GSEA v4.3.2] for the command line (all platforms). I chose to download the one for Mac, which results the `gsea_jar <- "~/Documents/BCB420/Mingzheng_Liu/Homework/GSEA_4.3.2/gsea-cli.sh"` jar file is not found.
-* the file paths for the parameter en_command in function of commandsGET() were weird. I have to specify the path I download for the gmt file, the result file, the rank file.
+* make sure to choose to download the [https://www.gsea-msigdb.org/gsea/downloads.jsp GSEA v4.3.2] for the command line (all platforms). I chose to download the one for Mac, which results in that the `gsea_jar <- "~/Documents/BCB420/Mingzheng_Liu/Homework/GSEA_4.3.2/gsea-cli.sh"` jar file is not found.
+* the file paths for the parameter en_command in function of commandsGET() were weird. I have to specify manually the path I download for the gmt file, the result file, the rank file.
 === Analysis in knitted Rmd file ===
 GSEA: check [https://htmlpreview.github.io/?https://github.com/bcb420-2023/Mingzheng_Liu/blob/main/Homework/GSEA.html htmlViewer]
 == Questions ==
