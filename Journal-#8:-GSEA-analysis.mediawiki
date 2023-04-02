@@ -16,7 +16,9 @@ Given the ranked list comparing mesenchymal and immunoreactive ovarian cancer su
 * minimum geneset size of 15
 * gene set permutation
 === Problems Encountered ===
-* choose to download the GSEA v4.3.2 for the command line (all platforms). I chose to download the one for Mac, which results the 
+* choose to download the [https://www.gsea-msigdb.org/gsea/downloads.jsp GSEA v4.3.2] for the command line (all platforms). I chose to download the one for Mac, which results the `gsea_jar <- "~/Documents/BCB420/Mingzheng_Liu/Homework/GSEA_4.3.2/gsea-cli.sh"` jar file is not found.
+* 
+=== Analysis in knitted Rmd file ===
 GSEA: check [https://htmlpreview.github.io/?https://github.com/bcb420-2023/Mingzheng_Liu/blob/main/Homework/GSEA.html htmlViewer]
 == Questions ==
 1. Explain the reasons for using each of the above parameters.
