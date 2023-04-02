@@ -8,6 +8,7 @@ __TOC__
 * Date started: Mar 20th
 * Date completed: Mar 30th
 = Content =
+== Rmd tips ==
 * Check [https://htmlpreview.github.io/?https://github.com/bcb420-2023/Mingzheng_Liu/blob/main/LecNotes/Lec7Notes.html Lec7Notes]
 == Extra Reading for Rmd ==
 * [https://www.rstudio.com/wp-content/uploads/2015/02/rmarkdown-cheatsheet.pdf cheatsheet]
