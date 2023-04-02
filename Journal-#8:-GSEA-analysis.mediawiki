@@ -29,7 +29,10 @@ analysisType: specifies the type of GSEA analysis to be performed. In this case,
 * Minimum geneset size: The minimum geneset size is used to ensure that the identified genesets are biologically relevant and not based on chance. A minimum geneset size of 15 is chosen to identify only those genesets that are sufficiently large and have a reasonable biological relevance.
 * Gene set permutation: Gene set permutation is a statistical method used to evaluate the statistical significance of the observed enrichment score. Permutation is used to create a null distribution of enrichment scores under the null hypothesis of no association between the phenotype and the gene sets. The enrichment score is compared with the null distribution to calculate a p-value and determine whether the enrichment score is significant.
 
-* What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:
+2. What is the top gene set returned for the Mesenchymal sub type? 
+3. What is the top gene set returned for the Immunoreactive subtype? 
+
+For each of the genesets answer the below questions:
 * What is its pvalue, ES, NES and FDR associated with it.
 * How many genes in its leading edge?
 * What is the top gene associated with this geneset.
