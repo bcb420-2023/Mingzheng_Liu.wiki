@@ -17,20 +17,17 @@ Given the ranked list comparing mesenchymal and immunoreactive ovarian cancer su
 * gene set permutation
 === Problems Encountered ===
 * choose to download the [https://www.gsea-msigdb.org/gsea/downloads.jsp GSEA v4.3.2] for the command line (all platforms). I chose to download the one for Mac, which results the `gsea_jar <- "~/Documents/BCB420/Mingzheng_Liu/Homework/GSEA_4.3.2/gsea-cli.sh"` jar file is not found.
-* 
+* the file paths for the parameter en_command in function of commandsGET() were weird. I have to specify the path I download for the gmt file, the result file, the rank file.
 === Analysis in knitted Rmd file ===
 GSEA: check [https://htmlpreview.github.io/?https://github.com/bcb420-2023/Mingzheng_Liu/blob/main/Homework/GSEA.html htmlViewer]
 == Questions ==
 1. Explain the reasons for using each of the above parameters.
 analysisType: specifies the type of GSEA analysis to be performed. In this case, the analysis type is "gsea" which is used to perform a gene set enrichment analysis.
-gmtFile: specifies the location of the Gene Matrix Transposed (GMT) file containing the gene sets. The GMT file used here is "Human_GOBP_AllPathways_no_GO_iea_March_02_2023_symbol.gmt".
-pvalue: sets the significance level (p-value) for the gene set enrichment analysis. The p-value threshold used in this analysis is 1.0, which is the highest value possible, meaning no genesets will be rejected based on their p-values.
-qvalue: sets the False Discovery Rate (FDR) threshold for the gene set enrichment analysis. The q-value threshold used in this analysis is 0.01.
-similaritycutoff: sets the similarity cutoff used to collapse the gene symbols to a single gene. The similarity cutoff used in this analysis is 0.375.
-coefficients: specifies the method used to calculate the enrichment score for the gene set. The coefficients used in this analysis is "COMBINED".
-ranksDataset1: specifies the location of the rank file containing the gene expression data for the Mesenchymal subtype.
-enrichmentsDataset1: specifies the location of the GSEA output file for the Mesenchymal subtype.
-filterByExpressions: specifies whether to filter out genes with low variance. In this case, it is set to false.
+* Ranked list: The ranked list is used to provide a score for each gene based on their differential expression between the two subtypes. The scores are used to determine the position of the gene in the ranked list, which is a crucial input for GSEA analysis.
+* Genesets: The genesets used for GSEA analysis are collections of functionally related genes. The Bader lab geneset collection is chosen because it contains GO biological process pathways and curated pathway databases. These genesets help to identify functional themes among differentially expressed genes and to gain biological insights into the underlying mechanisms of the phenotype.
+* Maximum geneset size: The maximum geneset size is used to limit the size of the genesets to avoid identifying overly broad and non-specific biological functions. A maximum geneset size of 200 is chosen because it is a common value used in GSEA analysis.
+* Minimum geneset size: The minimum geneset size is used to ensure that the identified genesets are biologically relevant and not based on chance. A minimum geneset size of 15 is chosen to identify only those genesets that are sufficiently large and have a reasonable biological relevance.
+* Gene set permutation: Gene set permutation is a statistical method used to evaluate the statistical significance of the observed enrichment score. Permutation is used to create a null distribution of enrichment scores under the null hypothesis of no association between the phenotype and the gene sets. The enrichment score is compared with the null distribution to calculate a p-value and determine whether the enrichment score is significant.
 
 * What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:
 * What is its pvalue, ES, NES and FDR associated with it.
