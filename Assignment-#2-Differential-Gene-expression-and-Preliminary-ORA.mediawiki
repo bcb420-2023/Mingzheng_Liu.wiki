@@ -36,7 +36,7 @@ ORA stands for Over-Representation Analysis, which is a computational method use
 ** Select a predefined gene set & Define a background gene set
 ** Perform a statistical test: Use a statistical test, such as the hypergeometric test or Fisher's exact test, to determine whether the predefined gene set is overrepresented in the differentially expressed genes compared to the background gene set. The test compares the number of genes in the predefined gene set that are differentially expressed to the number of genes in the background gene set that are differentially expressed.
 ** Correct for multiple testing: Correct for multiple testing to avoid false positive results due to the large number of gene sets being tested. Common methods include Bonferroni correction, False Discovery Rate (FDR) control, and Benjamini-Hochberg correction. We choose to use FDR in A2.
-** Biological interpretation: Interpret the results of the ORA to identify biological pathways and processes that are associated with the differentially expressed genes. This can be done using methods such as gene ontology analysis, pathway analysis, and functional enrichment analysis. We choose to use gene ontology analysis in A2.
+** Biological interpretation: Interpret the results of the ORA to identify biological pathways and processes that are associated with the differentially expressed genes. This can be done using methods such as gene ontology analysis, pathway analysis, and functional enrichment analysis. We choose to use g:profiler in A2.
 
 == g:profiler ==
 The use the g:profiler: [https://github.com/bcb420-2023/Mingzheng_Liu/wiki/Journal-%236:-G:Profiler Journal 6]
