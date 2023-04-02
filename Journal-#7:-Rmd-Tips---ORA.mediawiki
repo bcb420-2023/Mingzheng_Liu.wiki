@@ -20,4 +20,5 @@ __TOC__
 * Check [https://github.com/bcb420-2023/Mingzheng_Liu/blob/main/LecNotes/Lec7NotesORA.html Lec7NotesORA]
 == Conclusion ==
 * Know some rmd tips
+* Organized knowledge in ORA
 * Next step: Start working on Assignment 3
