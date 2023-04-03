@@ -18,7 +18,7 @@ __TOC__
 * [https://github.com/bcb420-2023/Mingzheng_Liu/wiki/Journal-%234:-Github-Set-up #4 GitHub Set-up]
 * [https://github.com/bcb420-2023/Mingzheng_Liu/wiki/Journal-%235:-Annotation-sources(GENCODE) #5 Annotation sources(GENCODE)]
 * [https://github.com/bcb420-2023/Mingzheng_Liu/wiki/Journal-%236:-G:Profiler #6 G:Profiler]
-* [https://github.com/bcb420-2023/Mingzheng_Liu/wiki/Journal-%237:-Rmd-Tips #7 Rmd Tips]
+* [https://github.com/bcb420-2023/Mingzheng_Liu/wiki/Journal-%237:-Rmd-Tips--&-ORA #7 Rmd Tips & ORA]
 * [https://github.com/bcb420-2023/Mingzheng_Liu/wiki/Journal-%238:-GSEA-analysis #8 GSEA analysis]
 = Assignments =
 * [https://github.com/bcb420-2023/Mingzheng_Liu/wiki/Assignment-%231-Data-Selection Assignment 1: Data Set Selection and Initial Processing.]
