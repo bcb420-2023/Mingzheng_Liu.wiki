@@ -10,8 +10,44 @@ __TOC__
 * Date started: Mar 28th
 * Date completed: Apr 4th
 = Content =
+== GSEA Analysis ==
+* A Homework Assignment is done on the mesenchymal vs immuno cell GSEA analysis: [https://github.com/bcb420-2023/Mingzheng_Liu/wiki/Journal-%238:-GSEA-analysis Journal 8]
+* GSEA stands for Gene Set Enrichment Analysis, and it involves analyzing a pre-defined set of genes that are functionally related or belong to the same biological pathway. GSEA can be used to identify groups of genes that are associated with a particular trait or disease.
+
+=== Non-Threshold vs Threshold ===
+* Thresholded ORA (T-ORA) is a variation of Over-Representation Analysis (ORA) that involves applying a fold-change or statistical significance threshold to the list of differentially expressed genes before performing the ORA analysis.
+
+* Non-Threholded ORA, all the differentially expressed genes are included in the analysis, regardless of the magnitude or direction of the fold-change. However, in T-ORA, only the genes that meet a certain threshold of differential expression (e.g., a fold-change of 2 or a p-value of 0.05) are included in the analysis.
+
+* The main difference between T-ORA and ORA is that T-ORA focuses on a subset of the differentially expressed genes, which can increase the sensitivity and specificity of the analysis. By focusing only on the genes that show a significant change in expression, T-ORA can identify biological pathways and processes that are more directly related to the phenotype or condition being studied.
+
+=== GSEA automation pipeline ===
+* GSEA automation pipeline is adapted from [https://github.com/BaderLab/Cytoscape_workflows/blob/master/EnrichmentMapPipeline/Protocol2_createEM.Rmd here.]
+
+== Cytoscape Visualization (Enrichment Map) ==
+* [https://cytoscape.org/ Cytoscape] is a popular open-source software platform used for visualizing, analyzing, and integrating molecular interaction networks.
+
+=== Enrichment Map ===
+* [https://apps.cytoscape.org/apps/enrichmentmap Enrichment Map] is a Cytoscape plugin that provides a visual representation of functional enrichment results. It creates a network-like representation of gene sets that have been enriched for specific biological functions or pathways, allowing users to identify patterns and relationships between different sets of genes.
+* Enrichment Map takes as input a list of gene sets that have been enriched for a particular function or pathway, and generates a network representation of the enriched gene sets. Each node in the network represents a gene set, and edges between nodes indicate significant overlap between the gene sets.
+* Enrichment Map also allows users to customize the visualization of the network, including the size and color of nodes, the thickness and color of edges, and the layout of the network. The resulting visualization can provide insights into the functional relationships between different gene sets and can help users identify potential key pathways or biological processes involved in their data.
+* '''similarity coefficient''' is a measure of the similarity between two gene sets based on their overlap. Specifically, it is calculated as the Jaccard index, which is the size of the intersection of the two sets divided by the size of the union of the two sets.
+* Use: gene sets are represented as nodes and edges between nodes indicate the similarity between the gene sets. Nodes that have high similarity coefficients are connected with thicker edges, while nodes with lower similarity coefficients are connected with thinner edges. 
+
+=== Cytoscape Automation ===
+* Cytoscape automation tutorial is found [https://github.com/cytoscape/cytoscape-tutorials/wiki#automation here.]
+
+== Interpretation ==
+=== Post-analysis using STRING ===
+* [https://string-db.org/cgi/input?sessionId=bPqNgCRKIJk9&input_page_active_form=multiple_identifiers STRING] (Search Tool for the Retrieval of Interacting Genes/Proteins) is a database and web resource that provides a comprehensive collection of protein-protein interaction (PPI) information for a wide range of organisms, including humans, mice, rats, fruit flies, and many others.
+* STRING collects experimental and predicted PPI data from a variety of sources, including high-throughput experiments, co-expression analysis, and text-mining of published literature. The database includes both direct and indirect interactions, as well as information about the functional and physical associations between proteins.
+* [https://apps.cytoscape.org/apps/stringapp A plugin version of String] is in the cytoscape app store.
+
+=== Dark Matter ===
+* refer to genomic regions that have not been well characterized or annotated, and therefore have unknown function or significance. These regions are often found in the non-coding regions of the genome, which make up the majority of the genome but have traditionally received less attention than the protein-coding regions.
+* Type 1: Annotated but functions get filtered out.
+* Type 2: No annotation.
 
 == Conclusion ==
-* rank gene expression level to make a heat map is so cool
-
-* Next step: Go check lecture content
+* I think this type of rna sequence experiment is not very suitable for doing network analysis. In the original article, they only draw conclusions from the fold change value of specific gene like Fox or Smo in the dataset.
+* Next step: finish up dark matter since I did not choose to use dark matter to do the analysis.
