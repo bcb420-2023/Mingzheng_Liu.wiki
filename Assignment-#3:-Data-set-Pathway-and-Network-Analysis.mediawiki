@@ -11,7 +11,7 @@ __TOC__
 * Date completed: Apr 4th
 = Content =
 == GSEA Analysis ==
-* A Homework Assignment is done on the mesenchymal vs immuno cell GSEA analysis: [https://github.com/bcb420-2023/Mingzheng_Liu/wiki/Journal-%238:-GSEA-analysis Journal 8]
+* A Homework Assignment is done on the mesenchymal vs immuno cell GSEA analysis: [https://github.com/bcb420-2023/Mingzheng_Liu/wiki/Journal-%238:-GSEA-&-Cytoscape Journal 8]
 * GSEA stands for Gene Set Enrichment Analysis, and it involves analyzing a pre-defined set of genes that are functionally related or belong to the same biological pathway. GSEA can be used to identify groups of genes that are associated with a particular trait or disease.
 
 === Non-Threshold vs Threshold ===
