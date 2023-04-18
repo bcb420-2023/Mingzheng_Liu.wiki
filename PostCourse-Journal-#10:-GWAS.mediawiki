@@ -19,4 +19,4 @@ GWAS analyzes individual genetic variations across the genome, while GSEA focuse
 * GSEA stands for Gene Set Enrichment Analysis, and it involves analyzing a pre-defined set of genes that are functionally related or belong to the same biological pathway. GSEA can be used to identify groups of genes that are associated with a particular trait or disease, even if individual genetic variants within those genes do not reach statistical significance in a GWAS.
 
 == Conclusion ==
-* Finish up all course content.
+* Developed an interest in GWAS.
