@@ -17,7 +17,7 @@ __TOC__
 * Typo of `bibliographt` instead of `bibliography`, resulting my lec7.bib do not work, so I didnt use bibtext reference in A2.
 * I am blind and illiterate, I wish there is auto-correction in R.
 == Over-representation Analysis (ORA) ==
-* Check [https://github.com/bcb420-2023/Mingzheng_Liu/blob/main/LecNotes/Lec7NotesORA.html Lec7NotesORA]
+* Check [https://htmlpreview.github.io/?https://github.com/bcb420-2023/Mingzheng_Liu/blob/main/LecNotes/Lec7NotesORA.html Lec7NotesORA]
 == Conclusion ==
 * Know some rmd tips
 * Organized knowledge in ORA
