@@ -23,3 +23,4 @@ Analyzing dark matter genes can be a challenging task, as their functions and ro
 
 == Conclusion ==
 * Finish up all course content.
+* My assignment data is not appropriate for doing a dark matter analysis. Maybe I will try it sometime in my future.
