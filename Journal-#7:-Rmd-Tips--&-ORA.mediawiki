@@ -18,6 +18,15 @@ __TOC__
 * I am blind and illiterate, I wish there is auto-correction in R.
 == Over-representation Analysis (ORA) ==
 * Check [https://htmlpreview.github.io/?https://github.com/bcb420-2023/Mingzheng_Liu/blob/main/LecNotes/Lec7NotesORA.html Lec7NotesORA]
+* prelim ORA
+* GMT file format
+
+* Thresholded list or non-thresholded list
+** Thresholded list - genes with p-value < threshold
+** Non-Thresholded list - ranked gene list
+* Over-Represemtation Analysis / Gene List Enrichment Analysis
+** Method used: Two-class design, Simple enrichment tests (DAVID, Gene Ontology, Enrichr).
+
 == Conclusion ==
 * Know some rmd tips
 * Organized knowledge in ORA
