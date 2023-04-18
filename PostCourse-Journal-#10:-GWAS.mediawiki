@@ -4,8 +4,8 @@ __TOC__
 * To know about the dark matter
 
 == Duration ==
-* Time estimated 2 h; taken 2 h;
-* Date started: Apr 4nd
+* Time estimated 1 h; taken 1 h;
+* Date started: Apr 7nd
 * Date completed: Apr 7th
 = Content =
 == what is GWAS? ==
