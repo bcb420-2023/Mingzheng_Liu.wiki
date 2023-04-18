@@ -1,10 +1,10 @@
 __TOC__
 = Prepare =
 == Objective ==
-* To set up the account used for BCB420
-* "set up my repository, personal page info, and get started on my journal entries."
+* To know about the dark matter
+
 == Duration ==
-* Time estimated 1 h; taken 1 h;
+* Time estimated 2 h; taken 2 h;
 * Date started: Apr 4nd
 * Date completed: Apr 7th
 = Content =
