@@ -1,0 +1,22 @@
+__TOC__
+= Prepare =
+== Objective ==
+* To know about the dark matter
+
+== Duration ==
+* Time estimated 2 h; taken 2 h;
+* Date started: Apr 4nd
+* Date completed: Apr 7th
+= Content =
+== what is GWAS? ==
+GWAS stands for Genome-Wide Association Study, and it involves analyzing a large number of genetic variants (usually millions) across the entire genome to identify associations between specific genetic variations and a particular trait or disease. In a GWAS, researchers compare the DNA of people with a particular trait or disease to the DNA of people without that trait or disease to identify which genetic variations are more common in one group than the other.
+
+== what does GWAS differ from GSEA? ==
+GWAS analyzes individual genetic variations across the genome, while GSEA focuses on groups of functionally related genes to identify their association with a trait or disease.
+
+* GWAS and GSEA are two different types of analyses used in genetics research to understand the relationship between genetic variations and complex traits.
+
+* GSEA stands for Gene Set Enrichment Analysis, and it involves analyzing a pre-defined set of genes that are functionally related or belong to the same biological pathway. GSEA can be used to identify groups of genes that are associated with a particular trait or disease, even if individual genetic variants within those genes do not reach statistical significance in a GWAS.
+
+== Conclusion ==
+* Finish up all course content.
