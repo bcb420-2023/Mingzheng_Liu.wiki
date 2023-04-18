@@ -8,6 +8,18 @@ __TOC__
 * Date started: Apr 4nd
 * Date completed: Apr 7th
 = Content =
+== what is dark matter? ==
+a set of genes that have not yet been functionally characterized or annotated, but are believed to play a role in biological processes. significance remain unknown.
+* In gene set enrichment studies, dark matter genes are often included in gene sets to identify enriched biological pathways or functions associated with a particular set of genes. This can provide insight into the potential role of these genes in specific biological processes, even if their exact function is not yet understood.
+== Dark Matter Analysis ==
+Analyzing dark matter genes can be a challenging task, as their functions and roles in biological processes are largely unknown.
+* Expression analysis: One approach is to examine the expression patterns of dark matter genes across different tissues, cell types, and developmental stages. This can provide clues about the potential biological roles of these genes based on their expression patterns.
+
+* Comparative genomics: Another strategy is to compare the sequences and genomic contexts of dark matter genes across different species. This can provide insights into their potential evolutionary conservation and functional relationships with other genes.
+
+* Functional assays: Functional assays such as gene knockdown or overexpression can be used to investigate the effects of dark matter genes on cellular processes. These experiments can provide clues about the potential functions of these genes in specific biological pathways or processes.
+
+* Integrative analysis: Integrating multiple sources of data, such as gene expression, comparative genomics, and functional assays, can provide a more comprehensive view of the potential functions of dark matter genes.
 
 == Conclusion ==
 * Finish up all course content.
